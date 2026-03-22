@@ -1,0 +1,206 @@
+/* Login page */
+.login-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 24px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.login-header {
+  padding: 32px 28px 24px;
+  text-align: center;
+  color: var(--accent-hover);
+
+  & h1 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--text);
+    margin: 16px 0 8px;
+  }
+
+  & p {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+  }
+}
+
+.login-roles {
+  padding: 0 12px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.login-role-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 14px 16px;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: var(--radius);
+  color: var(--text);
+  cursor: pointer;
+  transition: all 0.15s;
+  text-align: left;
+
+  &:hover {
+    background: var(--bg-hover);
+    border-color: var(--border);
+  }
+
+  &:disabled {
+    opacity: 0.4;
+    cursor: wait;
+  }
+}
+
+.login-role-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.login-role-label {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.login-role-meta {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+/* Permission matrix */
+.matrix-container {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+
+.matrix-table {
+  width: 100%;
+  border-collapse: collapse;
+  white-space: nowrap;
+  background: var(--bg-surface);
+
+  & th,
+  & td {
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  & thead th {
+    background: var(--bg-elevated);
+    border-bottom: 1px solid var(--border);
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+  }
+
+  & tbody tr:last-child td {
+    border-bottom: none;
+  }
+
+  & tbody tr:hover {
+    background: var(--bg-hover);
+  }
+}
+
+.matrix-header-permission {
+  text-align: left;
+}
+
+.matrix-header-type {
+  text-align: center;
+}
+
+.matrix-header-role {
+  text-align: center;
+  min-width: 100px;
+}
+
+.matrix-cell-permission {
+  & code {
+    display: block;
+    font-size: 0.8rem;
+    margin-bottom: 2px;
+  }
+}
+
+.matrix-cell-label {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.matrix-cell-type {
+  text-align: center;
+}
+
+.type-badge {
+  display: inline-block;
+  font-size: 0.7rem;
+  padding: 2px 8px;
+  border-radius: 99px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.type-page {
+  background: var(--info-bg);
+  color: var(--info);
+}
+
+.type-feature {
+  background: var(--success-bg);
+  color: var(--success);
+}
+
+.matrix-cell-toggle {
+  text-align: center;
+}
+
+.toggle-btn {
+  width: 36px;
+  height: 28px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.15s;
+  font-weight: 600;
+}
+
+.toggle-on {
+  background: var(--success-bg);
+  color: var(--success);
+  border-color: color-mix(in srgb, var(--success) 30%, transparent);
+
+  &:hover {
+    background: color-mix(in srgb, var(--success) 20%, transparent);
+  }
+}
+
+.toggle-off {
+  background: var(--bg-elevated);
+  color: var(--text-muted);
+
+  &:hover {
+    background: var(--bg-hover);
+    color: var(--text-secondary);
+  }
+}
